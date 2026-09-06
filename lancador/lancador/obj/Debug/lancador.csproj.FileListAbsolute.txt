@@ -1,0 +1,10 @@
+C:\Users\sorai\source\repos\lancador\lancador\obj\Debug\lancador.csproj.AssemblyReference.cache
+C:\Users\sorai\source\repos\lancador\lancador\obj\Debug\lancador.Form1.resources
+C:\Users\sorai\source\repos\lancador\lancador\obj\Debug\lancador.Properties.Resources.resources
+C:\Users\sorai\source\repos\lancador\lancador\obj\Debug\lancador.csproj.GenerateResource.cache
+C:\Users\sorai\source\repos\lancador\lancador\obj\Debug\lancador.csproj.CoreCompileInputs.cache
+C:\Users\sorai\source\repos\lancador\lancador\bin\Debug\lancador.exe.config
+C:\Users\sorai\source\repos\lancador\lancador\bin\Debug\lancador.exe
+C:\Users\sorai\source\repos\lancador\lancador\bin\Debug\lancador.pdb
+C:\Users\sorai\source\repos\lancador\lancador\obj\Debug\lancador.exe
+C:\Users\sorai\source\repos\lancador\lancador\obj\Debug\lancador.pdb

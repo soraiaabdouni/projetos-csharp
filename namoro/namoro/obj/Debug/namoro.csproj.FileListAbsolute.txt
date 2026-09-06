@@ -1,0 +1,10 @@
+C:\Users\sorai\source\repos\namoro\namoro\bin\Debug\namoro.exe.config
+C:\Users\sorai\source\repos\namoro\namoro\bin\Debug\namoro.exe
+C:\Users\sorai\source\repos\namoro\namoro\bin\Debug\namoro.pdb
+C:\Users\sorai\source\repos\namoro\namoro\obj\Debug\namoro.csproj.AssemblyReference.cache
+C:\Users\sorai\source\repos\namoro\namoro\obj\Debug\namoro.Form1.resources
+C:\Users\sorai\source\repos\namoro\namoro\obj\Debug\namoro.Properties.Resources.resources
+C:\Users\sorai\source\repos\namoro\namoro\obj\Debug\namoro.csproj.GenerateResource.cache
+C:\Users\sorai\source\repos\namoro\namoro\obj\Debug\namoro.csproj.CoreCompileInputs.cache
+C:\Users\sorai\source\repos\namoro\namoro\obj\Debug\namoro.exe
+C:\Users\sorai\source\repos\namoro\namoro\obj\Debug\namoro.pdb
